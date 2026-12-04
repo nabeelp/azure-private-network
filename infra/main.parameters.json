@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "environmentName": { "value": "${AZURE_ENV_NAME}" },
+    "resourceGroupName": { "value": "${AZURE_RESOURCE_GROUP=}" },
+    "resourcePrefix": { "value": "${AZURE_RESOURCE_PREFIX=}" },
+    "location": { "value": "${AZURE_LOCATION=southafricanorth}" },
+    "tenantId": { "value": "${AZURE_TENANT_ID}" },
+    "vpnAudienceId": { "value": "${AZURE_VPN_AUDIENCE_ID}" },
+    "hubAddressPrefix": { "value": "${HUB_ADDRESS_PREFIX=10.240.0.0/22}" },
+    "spokeAddressPool": { "value": "${SPOKE_ADDRESS_POOL=10.241.0.0/16}" },
+    "vpnClientAddressPrefix": { "value": "${VPN_CLIENT_ADDRESS_PREFIX=172.30.250.0/24}" }
+  }
+}

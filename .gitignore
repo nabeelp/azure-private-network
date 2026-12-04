@@ -1,0 +1,15 @@
+.azure/*
+.azure/cli/
+.azure/azd/
+!.azure/.gitignore
+!.azure/insights.json
+!.azure/infrastructure-plan.json
+.artifacts/
+.venv/
+infra/main.json
+infra/modules/*.json
+infra/examples/*.json
+*.zip
+azurevpnconfig*.xml
+scripts/.vpn-identity-*.json
+__pycache__/

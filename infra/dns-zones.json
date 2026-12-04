@@ -1,0 +1,7 @@
+[
+  "privatelink.blob.core.windows.net",
+  "privatelink.table.core.windows.net",
+  "privatelink.servicebus.windows.net",
+  "privatelink.servicebus.azure.net",
+  "privatelink.vaultcore.azure.net"
+]
